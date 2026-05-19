@@ -14,8 +14,8 @@
 ```
 key,text
 fnxm,√
-alpha,∞
-pi,π
+dkfvk,α
+vkdl,π
 ```
 
 ## 주의사항
